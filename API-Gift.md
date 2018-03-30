@@ -1,7 +1,7 @@
 ## POST:
 
 Permet de soumettre l'ensemble des lots d'un jeux, elle devra être appelée une fois par jeu, avant le début de l'opération.
-Des calls complémentaires manuels doivent être envisageables en cas d'ajouts de lots en cours d'opération.
+Des calls complémentaires manuels doivent être envisageables en cas d'ajout de lots en cours d'opération.
 L'API sera consultable via l'url suivante :
 
 > https://{URL Api Gamify}/gift/{id_api_game}
