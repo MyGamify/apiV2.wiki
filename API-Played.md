@@ -1,12 +1,12 @@
 ## POST:
 
-Permets de soumetre la liste des participations d'un jeu.
-Cette API etres applé le plus régulierement possible en cours d'opération (1 fois par minutes par exemple).
-L'API ceras consultable via l'url suivante :
+Permet de soumettre la liste des participations d'un jeu.
+Cette API doit être appelée le plus régulièrement possible en cours d'opération (1 fois par minutes par exemple).
+L'API sera consultable via l'url suivante :
 
 > https://{URL Api Gamify}/played/{id_api_game}/
 
-Donés attendu au format json:
+Données attendues au format json:
 
 ````json
 {
