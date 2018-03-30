@@ -8,7 +8,7 @@
 L'authentification sera effectuée par une clef dynamique transmise dans header HTTP via cURL.
 la clef devra être composée d'un token unique et d'une partie qui évolue chaque jour.
 
-Exemples possibles en php:
+Exemple possible en php:
 
 ````php
 <?php
