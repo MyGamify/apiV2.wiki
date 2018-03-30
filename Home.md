@@ -81,6 +81,7 @@ Les message d'erreurs seron transmis au format JSON, transmis de la maniere suiv
 	"error_code": "6",
 	"error_detail": "liste des ids invalide séparé par des ';'"
 }
+````
 
 
 **Erreur methode pas encore implémenté:**
@@ -89,3 +90,4 @@ Les message d'erreurs seron transmis au format JSON, transmis de la maniere suiv
 	"error": "Not implemented yet.",
 	"error_code": "7",
 }
+````
