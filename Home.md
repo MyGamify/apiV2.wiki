@@ -33,7 +33,7 @@ Les messages d'erreurs seront transmis au format JSON, transmis de la manière s
 }
 ````
 
-**Erreur inconue:**
+**Erreur inconnue:**
 ````json
 {
 	"error": "Erreur inconue",
@@ -52,7 +52,7 @@ Les messages d'erreurs seront transmis au format JSON, transmis de la manière s
 **Erreur id game:**
 ````json
 {
-	"error": "Le jeux {id_api_game} n'existe pas",
+	"error": "Le jeu {id_api_game} n'existe pas",
 	"error_code": "3"
 }
 ````
