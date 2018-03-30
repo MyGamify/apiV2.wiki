@@ -1,0 +1,60 @@
+## POST:
+
+Permets de soumetre la liste des participations d'un jeu.
+Cette API etres applé le plus régulierement possible en cours d'opération (1 fois par minutes par exemple).
+L'API ceras consultable via l'url suivante :
+
+> https://{URL Api Gamify}/played/{id_api_game}/
+
+Donés attendu au format json:
+
+````json
+{
+	"0":{
+		"id": "identifiant unique de la donnée",
+		"origine": "origine de la donnée",
+		"audio": "url fichier audio",
+		"date": "date time de la participation au format: (0000-00-00 00:00:00)",
+		"gift": "id du lot gagné (null si perdant)",
+		"phone": "n° téléphone au format international",
+		"phone_bis": "n° téléphone au format international bis",
+		"last_name": "nom du participant",
+		"first_name": "prénom du participant",
+		"address": "addresse du participant",
+		"address_bis": "addresse du participant",
+		"city": "ville du participant",
+		"country": "pays du participant"
+	},
+	"1":{
+		"id": "identifiant unique de la donnée",
+		"origine": "origine de la donnée",
+		"audio": "url fichier audio",
+		"date": "date time de la participation au format: (0000-00-00 00:00:00)",
+		"gift": "id du lot gagné (null si perdant)",
+		"phone": "n° téléphone au format international",
+		"phone_bis": "n° téléphone au format international bis",
+		"last_name": "nom du participant",
+		"first_name": "prénom du participant",
+		"address": "addresse du participant",
+		"address_bis": "addresse du participant",
+		"city": "ville du participant",
+		"country": "pays du participant"
+	},
+	"2":{
+		"id": "identifiant unique de la donnée",
+		"origine": "origine de la donnée",
+		"audio": "url fichier audio",
+		"date": "date time de la participation au format: (0000-00-00 00:00:00)",
+		"gift": "id du lot gagné (null si perdant)",
+		"phone": "n° téléphone au format international",
+		"phone_bis": "n° téléphone au format international bis",
+		"last_name": "nom du participant",
+		"first_name": "prénom du participant",
+		"address": "addresse du participant",
+		"address_bis": "addresse du participant",
+		"city": "ville du participant",
+		"country": "pays du participant"
+	},
+	[ ... ]
+}
+````
