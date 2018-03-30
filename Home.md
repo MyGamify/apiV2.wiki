@@ -7,7 +7,7 @@
 
 L'authentification sera effectuée par une clef dynamique transmise dans header HTTP via cURL.
 la clef devra être composée d'un token unique et d'une partie qui évolue chaque jour.
-Ne connaissant pas les langages utilisés par highCo voici un exemple php (d'autre exemples pourront être fournis sur demande)
+
 Exemples possibles en php:
 
 ````php
