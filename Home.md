@@ -23,9 +23,9 @@ Les champs "vide" devront être tout de même transmis avec la valeur `null`.
 
 ## Informations sur les messages d'erreur et de succès
 
-Les message d'erreurs seront transmis au format JSON, transmis de la manière suivante:
+Les messages d'erreurs seront transmis au format JSON, transmis de la manière suivante:
 
-**tout est ok:**
+**Tout est ok:**
 ````json
 {
 	"succes": "Les donnés {API Name} ont bien été importées dans gamify",
