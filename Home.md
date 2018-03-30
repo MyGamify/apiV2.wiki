@@ -1,4 +1,8 @@
 # API Http principe général
+* [API Gift](https://github.com/MyGamify/api/wiki/API-Gift) 
+* [API Played](https://github.com/MyGamify/api/wiki/API-Played)
+* [API Stats](https://github.com/MyGamify/api/wiki/API-Stats)
+
 ## Informations sur l'authentification
 
 L'authentification sera effectuée par une clef dynamique transmise dans header HTTP via cURL.
