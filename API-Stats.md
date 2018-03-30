@@ -22,7 +22,7 @@ Données attendues au format json:
 		"end_at": "date time indiquant la fin de la tranche donnée, au format: (0000-00-00 00:00:00)",
 	},
 	"1":{
-		"id": "identifiant unique de la donné",
+		"id": "identifiant unique de la donnée",
 		"origine": "origine de la donnée",
 		"number_call": "nombre d'appels",
 		"number_unfactured_call": "temps cumulé des appels non facturé en ms",
@@ -33,7 +33,7 @@ Données attendues au format json:
 		"end_at": "date time indiquant la fin de la tranche donnée, au format: (0000-00-00 00:00:00)",
 	},
 	"2":{
-		"id": "identifiant unique de la donné",
+		"id": "identifiant unique de la donnée",
 		"origine": "origine de la donnée",
 		"number_call": "nombre d'appels",
 		"number_unfactured_call": "temps cumulé des appels non facturé en ms",
