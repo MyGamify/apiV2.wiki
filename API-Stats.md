@@ -1,12 +1,12 @@
 ## POST:
 
-Permets de soumetre les données statistiques d'un jeu.
-Cette API devras etres appelée à chaque fois qu'un nouvelle tranche de statistiqes ceras disponible de votre coté.
-L'API ceras consultable via l'url suivante :
+Permet de soumettre les données statistiques d'un jeu.
+Cette API devra être appelée à chaque fois qu'une nouvelle tranche de statistiques sera disponible de votre coté.
+L'API sera consultable via l'url suivante :
 
 > https://{URL Api Gamify}/stats/{id_api_game}/
 
-Donés attendu au format json:
+Données attendues au format json:
 
 ````json
 {
@@ -29,8 +29,8 @@ Donés attendu au format json:
 		"number_sms": "nombre de sms",
 		"calling_duration": "temps cumulé des appels en ms",
 		"calling_average": "temps moyens des appels en ms",
-		"start_at": "date time indiquand le début de la tranche donnée, au format: (0000-00-00 00:00:00)",
-		"end_at": "date time indiquand la fin de la tranche donnée, au format: (0000-00-00 00:00:00)",
+		"start_at": "date time indiquant le début de la tranche donnée, au format: (0000-00-00 00:00:00)",
+		"end_at": "date time indiquant la fin de la tranche donnée, au format: (0000-00-00 00:00:00)",
 	},
 	"2":{
 		"id": "identifiant unique de la donné",
@@ -40,7 +40,7 @@ Donés attendu au format json:
 		"number_sms": "nombre de sms",
 		"calling_duration": "temps cumulé des appels en ms",
 		"calling_average": "temps moyens des appels en ms",
-		"start_at": "date time indiquand le début de la tranche donnée, au format: (0000-00-00 00:00:00)",
+		"start_at": "date time indiquant le début de la tranche donnée, au format: (0000-00-00 00:00:00)",
 		"end_at": "date time indiquand la fin de la tranche donnée, au format: (0000-00-00 00:00:00)",
 	},
 	[ ... ]
