@@ -1,5 +1,3 @@
-# API Http principe général
-
 ## Informations sur l'authentification
 
 L'authentification sera effectuée par une clef dynamique transmise dans header HTTP via cURL.
