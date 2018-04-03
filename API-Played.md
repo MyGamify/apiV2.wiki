@@ -18,12 +18,15 @@ Données attendues au format json:
 		"gift": "id du lot gagné (null si perdant)",
 		"phone": "n° téléphone au format international",
 		"phone_bis": "n° téléphone au format international bis",
+		"email": "emai@dmain.ext",
 		"last_name": "nom du participant",
 		"first_name": "prénom du participant",
 		"address": "addresse du participant",
 		"address_bis": "addresse du participant",
 		"city": "ville du participant",
-		"country": "pays du participant"
+		"country": "pays du participant",
+		"no_card": "12345678",
+		"optin": 1
 	},
 	"1":{
 		"id": "identifiant unique de la donnée",
@@ -33,12 +36,15 @@ Données attendues au format json:
 		"gift": "id du lot gagné (null si perdant)",
 		"phone": "n° téléphone au format international",
 		"phone_bis": "n° téléphone au format international bis",
+		"email": "emai@dmain.ext",
 		"last_name": "nom du participant",
 		"first_name": "prénom du participant",
 		"address": "addresse du participant",
 		"address_bis": "addresse du participant",
 		"city": "ville du participant",
-		"country": "pays du participant"
+		"country": "pays du participant",
+		"no_card": "12345678",
+		"optin": 0
 	},
 	"2":{
 		"id": "identifiant unique de la donnée",
@@ -48,12 +54,15 @@ Données attendues au format json:
 		"gift": "id du lot gagné (null si perdant)",
 		"phone": "n° téléphone au format international",
 		"phone_bis": "n° téléphone au format international bis",
+		"email": "emai@dmain.ext",
 		"last_name": "nom du participant",
 		"first_name": "prénom du participant",
 		"address": "addresse du participant",
 		"address_bis": "addresse du participant",
 		"city": "ville du participant",
-		"country": "pays du participant"
+		"country": "pays du participant",
+		"no_card": "12345678",
+		"optin": 0
 	},
 	[ ... ]
 }
