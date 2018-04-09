@@ -87,7 +87,15 @@ Les messages d'erreurs seront transmis au format JSON, transmis de la manière s
 **Erreur méthode pas encore implémentée:**
 ````json
 {
-	"error": "Not implemented yet.",
+	"error": "Méthode pas encore implémentée.",
 	"error_code": "7",
+}
+````
+
+**Erreur liée à l'origne:**
+````json
+{
+	"error": "Origne inconue ou invalide.",
+	"error_code": "8",
 }
 ````
