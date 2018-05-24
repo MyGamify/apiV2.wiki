@@ -26,6 +26,8 @@ Données attendues au format json:
 		"city": "ville du participant",
 		"country": "pays du participant",
 		"no_card": "12345678",
+                "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
+                "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 1
 	},
 	"1":{
@@ -44,6 +46,8 @@ Données attendues au format json:
 		"city": "ville du participant",
 		"country": "pays du participant",
 		"no_card": "12345678",
+                "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
+                "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 0
 	},
 	"2":{
@@ -62,6 +66,8 @@ Données attendues au format json:
 		"city": "ville du participant",
 		"country": "pays du participant",
 		"no_card": "12345678",
+                "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
+                "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 0
 	},
 	[ ... ]
