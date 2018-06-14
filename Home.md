@@ -21,15 +21,6 @@ $token = sha1( "{clef fournis par gamify}" . md5( date('Y-m-d') ) );
 L'ensemble des données devront être fournies au format JSON validé par [json lint](https://jsonlint.com/).
 Les champs "vide" devront être tout de même transmis avec la valeur `null`.
 
-Toutes les données envoyées dans getCurlData devront se trouver dans un Array. Exemple : 
-````php
-getCurlData(API_LINK, [
-["id => 1",[...],"origine => web"],
-["id => 2",[...],"origine => web"],
-["id => 3",[...],"origine => web"],
-]);
-````
-
 ## Informations sur les messages d'erreur et de succès
 
 Les messages d'erreurs seront transmis au format JSON, transmis de la manière suivante:
