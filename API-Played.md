@@ -11,7 +11,7 @@ Données attendues au format json:
 ````json
 {
 	"0":{
-		"id": "identifiant unique de la donnée",
+		"key": "identifiant unique de la donnée",
 		"origine": "origine de la donnée",
 		"audio": "url fichier audio",
 		"participation_date": "date time de la participation au format: (0000-00-00 00:00:00)",
@@ -26,12 +26,12 @@ Données attendues au format json:
 		"city": "ville du participant",
 		"country": "pays du participant",
 		"no_card": "12345678",
-                "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
-                "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
+        "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
+        "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 1
 	},
 	"1":{
-		"id": "identifiant unique de la donnée",
+		"key": "identifiant unique de la donnée",
 		"origine": "origine de la donnée",
 		"audio": "url fichier audio",
 		"participation_date": "date time de la participation au format: (0000-00-00 00:00:00)",
@@ -46,12 +46,12 @@ Données attendues au format json:
 		"city": "ville du participant",
 		"country": "pays du participant",
 		"no_card": "12345678",
-                "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
-                "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
+        "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
+        "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 0
 	},
 	"2":{
-		"id": "identifiant unique de la donnée",
+		"key": "identifiant unique de la donnée",
 		"origine": "origine de la donnée",
 		"audio": "url fichier audio",
 		"participation_date": "date time de la participation au format: (0000-00-00 00:00:00)",
@@ -66,8 +66,8 @@ Données attendues au format json:
 		"city": "ville du participant",
 		"country": "pays du participant",
 		"no_card": "12345678",
-                "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
-                "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
+        "generic_data": "champ permettant l'ajout d'informations spécifiques à des jeux",
+        "generic_data_bis": "champ permettant l'ajout d'informations spécifiques à des jeux",
 		"optin": 0
 	},
 	[ ... ]
