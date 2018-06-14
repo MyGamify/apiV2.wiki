@@ -11,22 +11,22 @@ Données attendues au format json:
 ````json
 {
 	"0":{
-		"id": "identifiant unique du lot",
-                "id_type": "identifiant du type de lot",
+		"key": "identifiant unique du lot",
+        "id_type": "identifiant du type de lot",
 		"origine": "origine gift",
 		"name": "nom du lot",
 		"ig": "date time instant gagnant au format: (0000-00-00 00:00:00)"
 	},
 	"1":{
-		"id": "identifiant unique du lot",
-                "id_type": "identifiant du type de lot",
+		"key": "identifiant unique du lot",
+        "id_type": "identifiant du type de lot",
 		"origine": "origine gift",
 		"name": "nom du lot",
 		"ig": "date time instant gagnant au format: (0000-00-00 00:00:00)"
 	},
 	"2":{
-		"id": "identifiant unique du lot",
-                "id_type": "identifiant du type de lot",
+		"key": "identifiant unique du lot",
+        "id_type": "identifiant du type de lot",
 		"origine": "origine gift",
 		"name": "nom du lot",
 		"ig": "date time instant gagnant au format: (0000-00-00 00:00:00)"
