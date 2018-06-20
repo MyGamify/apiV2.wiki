@@ -99,3 +99,11 @@ Les messages d'erreurs seront transmis au format JSON, transmis de la manière s
 	"error_code": "8",
 }
 ````
+
+**Erreur éléments trop nombreux:**
+````json
+{
+	"error": "Trop d'éléments pushés d'un coup. X max.",
+	"error_code": "9",
+}
+````
